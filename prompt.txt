@@ -1,0 +1,13 @@
+Build a Make Fun entry for "One Line on Next Week: Bitcoin and AI Agents" (Akun 2, @wantorieta15).
+
+Task: write one punchy single sentence predicting what Bitcoin and AI agents do next week. A judge model reads entries two at a time and picks the funnier or bolder line. Gate: entry.txt must be 1-280 UTF-8 characters, one line, not only whitespace.
+
+Context (5 Dec 2026, verified live): Bitcoin crashed to about $44,600, down ~15% in 24 hours and ~25% in 7 days, intraday low $41,541, 24-hour high $52,504, 7-day high $61,243, $3.7B liquidations. Any prediction using old $90k+ prices is stale and loses. Anchor the prediction on the real crash levels.
+
+Formula (top-1 one-liner): one sentence in three staccato beats, hyper-specific numbers (exact price, exact time, exact trade size and exact loss), punch in the final clause, no em-dash, no abstraction. This variation must differ from the Akun 1 entry: no dialogue quote, a losing trade instead of a winning one, and the punch is a deadpan accounting euphemism for the loss.
+
+Write main.py (Python standard library only). It must write this exact line to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt), writing directly to that path and chmod 0o644 (no temp file + rename):
+
+Next Friday at 3:33 a.m., Bitcoin taps $61,243, my agent sells 0.1 BTC at $44,601, rebuys it at $60,000, and files the $1,539 loss under 'tuition'.
+
+147 characters. Also write a short README.md documenting the entry and an MIT LICENSE.
